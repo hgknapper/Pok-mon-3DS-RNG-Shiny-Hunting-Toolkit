@@ -1,4 +1,4 @@
-# Pok-mon-3DS-RNG-Shiny-Hunting-Toolkit
+# Pokmon 3DS RNG Shiny Hunting Toolkit
 
 Pokémon 3DS RNG & Shiny Hunting Toolkit
 
