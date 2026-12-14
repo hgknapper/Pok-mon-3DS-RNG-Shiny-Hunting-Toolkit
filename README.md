@@ -1,4 +1,18 @@
-# Pokmon 3DS RNG Shiny Hunting Toolkit
+# Pokémon 3DS RNG & Shiny Hunting Toolkit
+
+## Public beta installation
+
+This repository now packages the existing Linux/Steam Deck toolkit. See [supported revisions and live-validation scope](docs/SUPPORT.md) before running a mode.
+
+```bash
+./install.sh
+./launch.sh
+# Optional application-menu shortcut:
+python3 install-desktop.py
+```
+
+Read [Azahar settings and dependencies](docs/INSTALL.md), [starting positions and mode instructions](docs/MODES.md), [technical research](docs/TECHNICAL_RESEARCH.md), [test results](docs/TEST_RESULTS.md), [third-party notices](THIRD_PARTY_NOTICES.md), and [contributing](CONTRIBUTING.md). ROMs, saves, RAM dumps, personal settings and emulator files are not included.
+
 
 Pokémon 3DS RNG & Shiny Hunting Toolkit
 
@@ -269,7 +283,7 @@ General Future Improvements
 * [ ]	Expanded Poké Ball management.
 * [ ]	Additional language support.
 * [ ]	Windows compatibility.
-* [ ]	Simplified installation.
+* [x]	Local virtual-environment installation and launch scripts.
 * [ ]	Automatic game profile selection for additional revisions.
 
 Shiny RNG functionality will respect the game’s shiny locks. Not every stationary, starter or gift Pokémon can legitimately be obtained as shiny.
@@ -305,7 +319,7 @@ Game Language	English recommended
 GDB Stub	Enabled
 GDB Port	24689
 Global Emulation Speed	100%
-Per-Game Emulation Speed	Unthrottled
+Per-Game Starting Speed	Use global 100%; Ctrl+Z toggles Unthrottled during supported modes
 Starting Emulation Speed	Normal / 100%
 
 The GDB connection should remain local to the host computer and should not be exposed to the internet.
@@ -344,7 +358,7 @@ Toggle Turbo Mode	Unbound
 Increase Speed Limit	+
 Decrease Speed Limit	-
 
-The restart shortcut required by automated starter hunting must also match the current toolkit implementation. Its exact configuration will be confirmed in the release instructions.
+The working Restart Emulation shortcut is **F6**. See [the complete release setup instructions](docs/INSTALL.md) for the distinct speed controls and keyboard bindings.
 
 Configuring Unthrottled Mode
 
@@ -352,7 +366,7 @@ Correct configuration of Unthrottled mode is important.
 
 1. Set Azahar’s global emulation speed limit to 100%.
 2. Open the individual Pokémon game’s properties.
-3. Configure the game’s custom emulation speed limit as Unthrottled.
+3. Ensure a per-game configuration exists and starts using the global 100% limit (`frame_limit\use_global=true`). The working configuration contains no separate numerical per-game limit; do not start the game already unthrottled.
 4. Configure Toggle Per-Application Speed to Ctrl + Z.
 5. Remove the Toggle Turbo Mode hotkey.
 6. Ensure the emulator is running at normal 100% speed before starting the toolkit.
@@ -478,3 +492,7 @@ Users are responsible for supplying their own legally obtained games, backing up
 The toolkit is provided without any guarantee of flawless operation or acceptance of obtained Pokémon by Pokémon HOME.
 
 Always back up your save files before using experimental automation.
+
+## Licence and development workflow
+
+Distributed under [GPL-3.0](LICENSE), with [upstream notices](THIRD_PARTY_NOTICES.md) retained. See [AGENTS.md](AGENTS.md) for the permanent tested-change publication and versioned-release workflow.

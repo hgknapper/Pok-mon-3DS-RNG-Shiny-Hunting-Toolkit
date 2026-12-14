@@ -1,0 +1,53 @@
+{
+  "id": "ORAS_AS_UPDATE_7280",
+  "game": "Alpha Sapphire",
+  "title_id": "000400000011C500",
+  "version": "update-7280",
+  "status": "AS wild identity and battle ActionSelect ownership live verified for current installed build; capture path remains gated",
+  "identity": {
+    "update_title": "0004000E0011C500",
+    "tmd_version": 7280,
+    "ncch_remaster": 7,
+    "app_sha256": "9647738842c4f3bed4deb031c147443f47a677d85a8dfb8e839824550aa94ed1"
+  },
+  "trainer": {
+    "tid_sid_address": 147329856,
+    "status": "LIVE VERIFIED stable triple-read in Alpha Sapphire overworld and battle",
+    "tid_sid_type": "u16,u16 little-endian"
+  },
+  "player": {
+    "map_id_address": 135822292,
+    "position_addresses": [135822324, 135822332, 135822328],
+    "position_type": "float32-le",
+    "facing_address": null,
+    "status": "LIVE VERIFIED AS Route 127 movement; facing unresolved"
+  },
+  "wild_encounter": {
+    "status": "LIVE VERIFIED candidate slot transition and verified ActionSelect-owned battle snapshot",
+    "address": 136313452,
+    "stride": 484,
+    "slots": 5,
+    "slot0_status": "valid stable battle PK6; invalid stable overworld",
+    "player_shiny_source": "trainer.tid_sid + PK6 PID",
+    "ownership_verified": true
+  },
+  "battle_process": {
+    "main_process_pointer": 147231252,
+    "main_process_vtable": 8226256,
+    "manager_pointer_offset": 60,
+    "status": "LIVE VERIFIED in AS battle and command-menu transition",
+    "action_select": {
+      "option_count": 4,
+      "semantic_indices": {"FIGHT": 0, "BAG": 1, "POKEMON": 2, "RUN": 3},
+      "navigation_selected_offset": "0x14",
+      "navigation_previous_offset": "0x15",
+      "navigation_count_offset": "0x10"
+    }
+  },
+  "battle_fingerprints": [
+    {"name": "setup_wild", "address": 1928408, "sha256": "110b23b0f077d4a2070b0503f4a37fdc1168f2083a38458b4c377499eeac9815"},
+    {"name": "battle_vtable", "address": 8226256, "sha256": "ed8c2d89fe0d4871acad609c0b11c7bc47e9d98f94b13123d8f647d6877f826d"},
+    {"name": "situation_begin", "address": 7751888, "sha256": "1d39f49bc0cb69cad9144c7dce89ff1417d7133ee9900f11def5aeb67728b307"},
+    {"name": "situation_get", "address": 7751272, "sha256": "2da57bc1433b5a5724045d78a503b9446dc036dc04739415c07407c75ace7064"}
+  ]
+}

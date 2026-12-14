@@ -1,0 +1,88 @@
+{
+  "id": "XY_X_1.0",
+  "game": "X",
+  "title_id": "0004000000055D00",
+  "version": "1.0",
+  "tested_region": "PAL/Europe",
+  "memory_write_allowed": false,
+  "rng": {
+    "mt_pointer_slot": 6206748,
+    "tiny_pointer_slot": 6206752,
+    "status": "verified full live transitions"
+  },
+  "trainer_ram": {
+    "address": 147299372,
+    "status": "verified against save; save remains default"
+  },
+  "party": {
+    "address": 147725544,
+    "stride": 484,
+    "slots": 6,
+    "status": "verified slot 1 real Froakie; nonempty slots 2\u20136 and stride remain candidates",
+    "slot1_evidence": [
+      "captures/20260921T073404.878995Z",
+      "captures/20260921T073527.415419Z"
+    ]
+  },
+  "features": {
+    "live_rng": true,
+    "trainer_save": true,
+    "party_research": true,
+    "automated_hunts": false
+  },
+  "fingerprints": [
+    {
+      "address": 1154124,
+      "size": 384,
+      "sha256": "ae40a1b6c6ade63e6e21a97aea3b77f35588cd77da62ae7d3bf61266511d4d42",
+      "purpose": "MT generator"
+    },
+    {
+      "address": 1457348,
+      "size": 384,
+      "sha256": "fe2446805233f1fb7ee25179b9b22240f25d4fd11dcdeb83435838301c53a37b",
+      "purpose": "TinyMT generator"
+    },
+    {
+      "address": 1103144,
+      "size": 52,
+      "sha256": "4bf17da272ba7e8a2c1e30f13df1efbe463e71649f94c478adfd103e600179a3",
+      "purpose": "MT gameplay pointer callback"
+    },
+    {
+      "address": 1082204,
+      "size": 36,
+      "sha256": "5c0a349c32b7c2d56cbab3b3d1c9a2dc43ffde563972f74d9f79224eaa329ff0",
+      "purpose": "TinyMT gameplay pointer initialization"
+    }
+  ],
+  "evidence": "DEVELOPMENT_NOTES.md; captures/20260916T225324.030142Z; captures/20260920T222448.998704Z",
+  "starter_field_model": {
+    "species": 656,
+    "status": "VERIFIED on two independent ordinary Froakie generations; exceptional PID paths untested",
+    "ec_relative_offset": 0,
+    "pid_relative_offset": 1,
+    "iv_relative_offsets": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "iv_order": [
+      "HP",
+      "Attack",
+      "Defense",
+      "SpAttack",
+      "SpDefense",
+      "Speed"
+    ],
+    "nature_relative_offset": 9,
+    "input_delay_status": "CANDIDATE; no fixed delay verified",
+    "evidence": [
+      "captures/20260921T073404.878995Z/froakie_analysis.json",
+      "captures/20260921T111500.373109Z/froakie_analysis.json"
+    ]
+  }
+}

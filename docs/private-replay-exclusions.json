@@ -1,0 +1,127 @@
+{
+  "test_action_cursor": [
+    "ActionCursorTests.test_v24_capture_fixture_resolves_chain"
+  ],
+  "test_bounded_xy": [
+    "BoundedTests.test_live_missed_dialogue_edge_stops_without_second_a"
+  ],
+  "test_breeding_calibration": [
+    "BreedingCalibrationTests.test_two_egg_fixture_identifies_new_party_egg"
+  ],
+  "test_daycare_rng": [
+    "DaycareRNGTests.test_sample03_seed_is_adjacent_main_mt_pair"
+  ],
+  "test_dialogue_anchor": [
+    "PaneBindingTests.test_changed_marker_link_identified",
+    "PaneBindingTests.test_different_application_root_rejected",
+    "PaneBindingTests.test_invalid_type_name_pointer_fingerprint_all_remain_unknown",
+    "PaneBindingTests.test_ready_replacement_is_only_baseline",
+    "PaneBindingTests.test_rebind_uses_full_captured_tree_and_stable_duplicate_reads",
+    "PaneBindingTests.test_same_session_stable_known_handoff",
+    "PaneBindingTests.test_stale_result_session_refused",
+    "PaneBindingTests.test_stop_and_session_profile_change_refuse_resolution",
+    "PaneBindingTests.test_teardown_bound_covers_recorded_remaining_transition",
+    "PaneBindingTests.test_unexpected_semantic_state_is_not_a_handoff",
+    "PaneBindingTests.test_unknown_bound_and_disconnect_fail_closed",
+    "PaneBindingTests.test_unstable_new_pointer_chain_cannot_rebind",
+    "StoredHandoffTests.test_five_previous_successes_used_input28_for_selector_handoff",
+    "StoredHandoffTests.test_two_real_failures_fell_before_stale_rise_validation"
+  ],
+  "test_dialogue_edge": [
+    "EdgeTests.test_real_resumed_event_edges_and_generated_core"
+  ],
+  "test_dialogue_pane": [
+    "DialoguePaneTests.test_both_real_transition_traces",
+    "DialoguePaneTests.test_captured_null_cache_ready_and_busy",
+    "DialoguePaneTests.test_changed_chain_is_unknown",
+    "DialoguePaneTests.test_disconnect_releases_and_never_sends_input",
+    "DialoguePaneTests.test_live_code_mismatch_is_unknown",
+    "DialoguePaneTests.test_missing_child_and_cycle_fail_closed",
+    "DialoguePaneTests.test_torn_flag_is_unknown",
+    "DialoguePaneTests.test_unexpected_event_is_not_ready",
+    "DialoguePaneTests.test_unknown_on_invalid_pointer_type_bounds_or_name",
+    "DialoguePaneTests.test_unknown_releases_and_never_sends_input",
+    "DialoguePaneTests.test_wrong_revision_rejected"
+  ],
+  "test_final_yes": [
+    "FinalYesTests.test_current_live_result_and_generation_edge"
+  ],
+  "test_froakie_evidence": [
+    "FroakieEvidenceTests.test_live_sample_correlates_and_core_is_stable",
+    "FroakieEvidenceTests.test_two_independent_generations_match_shared_field_model"
+  ],
+  "test_rng_calibration": [
+    "MatchTests.test_preserved_real_x15_froakie_capture"
+  ],
+  "test_rng_prediction": [
+    "StarterModelTests.test_three_real_froakie_captures",
+    "StarterModelTests.test_x10_has_two_independent_real_generations"
+  ],
+  "test_starter_selector": [
+    "StarterSelectorTests.test_animation_is_busy_not_permission",
+    "StarterSelectorTests.test_confirmation_guards",
+    "StarterSelectorTests.test_confirmation_reversible_yes_no_yes",
+    "StarterSelectorTests.test_initial_none_does_not_claim_chespin",
+    "StarterSelectorTests.test_invalid_pointer_or_wrong_type",
+    "StarterSelectorTests.test_missing_module_or_process",
+    "StarterSelectorTests.test_no_cancel_returns_to_same_froakie",
+    "StarterSelectorTests.test_out_of_range_and_disagreeing_index",
+    "StarterSelectorTests.test_real_confirmation_opening_trace",
+    "StarterSelectorTests.test_reversible_three_species_from_real_captures",
+    "StarterSelectorTests.test_torn_selection_never_ready",
+    "StarterSelectorTests.test_unknown_releases_and_sends_nothing",
+    "StarterSelectorTests.test_wrong_module_fingerprint",
+    "StarterSelectorTests.test_wrong_species_and_mode_fail_closed"
+  ],
+  "test_state_evidence": [
+    "StateEvidenceTests.test_dialogue_buffer_cannot_distinguish_page",
+    "StateEvidenceTests.test_menu_pointer_chain_relocates",
+    "StateEvidenceTests.test_nickname_cursor_revisit",
+    "StateEvidenceTests.test_real_third_pk6_presence",
+    "StateEvidenceTests.test_starter_cursor_not_in_event_capture",
+    "StateEvidenceTests.test_torn_pk6_fails",
+    "StateEvidenceTests.test_turn_and_three_steps"
+  ],
+  "test_trigger_reference": [
+    "RealReferenceAuditTests.test_five_original_samples_are_untouched_exact_reconstructions",
+    "RealReferenceAuditTests.test_persisted_v2_epoch_is_compatible_and_selects_modal_delay"
+  ],
+  "test_verification": [
+    "VerificationTests.test_replay_real_encounter_capture"
+  ],
+  "test_wait_mark_probe": [
+    "WaitMarkSafety.test_candidate_double_read_preserves_raw_bit",
+    "WaitMarkSafety.test_missing_child_is_unknown",
+    "WaitMarkSafety.test_out_of_bounds_index_does_not_read_array",
+    "WaitMarkSafety.test_real_null_cache_is_unknown",
+    "WaitMarkSafety.test_torn_flag_is_unknown"
+  ],
+  "test_wild_gui_test": [
+    "WildGuiTestContracts.test_current_fletchling_inspection_reports_admission_failure_without_escape_input",
+    "WildGuiTestContracts.test_current_pidgey_window_capture_failure_sent_no_escape_input",
+    "WildGuiTestContracts.test_cycle_50_recovery_fixture_has_stable_new_raw_hash_and_same_ec_pid",
+    "WildGuiTestContracts.test_failed_scatterbug_combined_cycle_preserves_exact_pre_escape_failure",
+    "WildGuiTestContracts.test_fletchling_unknown_loader_passes_gate_only_with_live_signatures",
+    "WildGuiTestContracts.test_live_pidgey_inspection_and_escape_fixture_remain_separate",
+    "WildGuiTestContracts.test_long_run_cycle_38_field_fixture_uses_live_field_bytes_not_stale_loader",
+    "WildGuiTestContracts.test_replay_historical_zero_root_field_and_transition_candidate",
+    "WildGuiTestContracts.test_twelfth_cycle_failure_fixture_was_live_battle_not_field"
+  ],
+  "test_wild_horde_state": [
+    "CaptureReplayTests.test_confirmed_horde_replay_is_five_replacements_after_bunnelby",
+    "HordeStartupAdmissionTests.test_current_failure_capture_stopped_before_any_directional_input_for_controller_only_b",
+    "RecoveryEvidenceTests.test_actual_recovered_run_waited_over_twenty_five_seconds_before_retry"
+  ],
+  "test_x15": [
+    "X15Tests.test_captured_turns_and_steps",
+    "X15Tests.test_dialogue_flag_rejected_by_ground_truth",
+    "X15Tests.test_direct_rng_and_captured_transitions",
+    "X15Tests.test_menu_reversible_evidence",
+    "X15Tests.test_party_revision_address_and_torn_guard",
+    "X15Tests.test_real_froakie_and_rng_alignment",
+    "X15Tests.test_x10_profile_preserved"
+  ],
+  "test_y_provisional": [
+    "ProvisionalYTests.test_y_identity_gate_uses_statically_matched_code_regions"
+  ]
+}

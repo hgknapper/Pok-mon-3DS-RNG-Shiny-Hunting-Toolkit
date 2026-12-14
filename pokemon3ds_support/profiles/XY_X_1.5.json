@@ -1,0 +1,307 @@
+{
+  "id": "XY_X_1.5",
+  "game": "X",
+  "title_id": "0004000000055D00",
+  "version": "1.5",
+  "tested_region": "PAL/Europe",
+  "memory_write_allowed": false,
+  "identity": {
+    "update_title": "0004000E00055D00",
+    "tmd_version": 5232,
+    "ncch_remaster": 5,
+    "status": "VERIFIED installed update bytes match five live executable regions",
+    "app_sha256": "7ad0f74531dfc18aaee70a9705f408561dbf65c06e373d95df00cf1e975e3c66",
+    "code_sha256": "7dc08ac5e2a87adabc31c304e1dfa3120a598ef072441983d09c96768cf67e74"
+  },
+  "rng": {
+    "mt_state_address": 147138632,
+    "tiny_state_address": 147138568,
+    "status": "VERIFIED exact full-state transitions; direct addresses only, no pointer path claim",
+    "units": "RNG calls, not display frames"
+  },
+  "trainer_ram": {
+    "address": 147299388,
+    "name_offset": 72,
+    "name_size": 26,
+    "language_offset": 45,
+    "status": "VERIFIED TID/SID/name against independent save, repeated reads",
+    "language_status": "STRONG CANDIDATE English=2"
+  },
+  "party": {
+    "address": 147725560,
+    "stride": 484,
+    "slots": 6,
+    "status": "VERIFIED slot 1 real Froakie with stable double core, valid checksum/sanity, current trainer ownership and observed generation; nonempty slots 2-6 and stride remain UNRESOLVED",
+    "slot1_evidence": [
+      "captures/20260921T171419.671713Z",
+      "captures/x15_20260921T164202Z/froakie_received",
+      "captures/x15_20260921T164202Z/froakie_analysis.json"
+    ]
+  },
+  "player": {
+    "direction_address": 147222930,
+    "direction_type": "u8",
+    "direction_observed": {
+      "0": "UP",
+      "2": "LEFT"
+    },
+    "direction_status": "VERIFIED for UP/LEFT in this Aquacorde approach; other directions untested",
+    "position_addresses": [
+      147222944,
+      147222948,
+      147222952
+    ],
+    "position_type": "float32-le",
+    "position_status": "STRONG CANDIDATE world axes; repeated third-axis movement and first-axis trigger step; height constant only",
+    "map_candidate_address": 147222928,
+    "map_status": "UNRESOLVED: value 8 constant; no map transition tested",
+    "starter_approach": {
+      "x_values": [8253.0],
+      "height": 147.0,
+      "z_values": [9837.0, 9855.0, 9873.0, 9891.0],
+      "left_direction": 2,
+      "tile_units": 18.0,
+      "max_left_inputs": 2,
+      "status": "SCOPED EXISTING EVIDENCE: all four positions were recorded in successful Aquacorde starter approaches; event transition after LEFT was recorded, but left-only navigation awaits user live verification"
+    }
+  },
+  "event": {
+    "pointer_address": 147222572,
+    "flag_address": 147222584,
+    "status": "STRONG CANDIDATE: zero throughout approach, pointer 0x08803BA4 / flag 1 at observed event; not readiness",
+    "dialogue_type_candidate": 5883440,
+    "menu_chain": {
+      "offset": 144,
+      "type_word": 5880904,
+      "self_reference_offset": 68,
+      "cursor_offset": 188,
+      "count_offset": 196,
+      "status": "STRONG CANDIDATE: nickname cursor 0-1-0 and count 4; separate Yes/No allocation count 2; not starter-selection UI"
+    }
+  },
+  "dialogue": {
+    "address": 6201736,
+    "status": "REJECTED exclusive 0x0D=dialogue-active interpretation: 0x0D also in overworld; this address is not used for readiness",
+    "wait_mark": {
+      "status": "VERIFIED on two ordinary Aquacorde dialogue page transitions in one X 1.5 session; not a universal menu/hunt predicate",
+      "marker_vtable": 5876048,
+      "pane_vtable": 5870508,
+      "find_method": 3203624,
+      "pane_name": "3p",
+      "flag_offset": 183,
+      "flag_mask": 1,
+      "lifecycle_guard": 2,
+      "evidence": [
+        "captures/state_gui_20260921T174359Z/keywait_05_transition1_100ms",
+        "captures/state_gui_20260921T174359Z/keywait_06_transition2"
+      ],
+      "fingerprints": [
+        {
+          "address": 7579712,
+          "size": 48,
+          "sha256": "48f8f1aceff82682b3b7b616f7ad2b4dcf46e5c78500dc7e59dd682116318f24",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        },
+        {
+          "address": 7589488,
+          "size": 32,
+          "sha256": "4b98973bfadb6616e54588e5f5a73cc52c53bf8a971c48e8f9723a0fa0df4f93",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        },
+        {
+          "address": 7275360,
+          "size": 36,
+          "sha256": "15085d40de095f942df155b8120ca2062eb38e2f3177ab994f11b8b524c8677b",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        },
+        {
+          "address": 7277068,
+          "size": 224,
+          "sha256": "45e6bbc3d99bc87c9db093b8d21f47fcb69ca146edb6dcb689763076ac68d993",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        },
+        {
+          "address": 3203624,
+          "size": 116,
+          "sha256": "ecf66e7d73c4b9a3a1dfe24731249f889bb56bc1e48cf988acf9f94dffc53301",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        },
+        {
+          "address": 1522548,
+          "size": 28,
+          "sha256": "5d317be26d9c3264bf41465805ec49d1efb7200160fc9fb74bf52ef9fbfc1d5f",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        },
+        {
+          "address": 3408892,
+          "size": 56,
+          "sha256": "794e236d3e85c689687210c51909d455808128f481813e3158ce4a1ae261f0c9",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        },
+        {
+          "address": 4822756,
+          "size": 128,
+          "sha256": "85f74a3831e80dcd84b6a39f14d52fc341e18e0d47ec230d472f839c823c662d",
+          "purpose": "X 1.5 key-wait pane lookup/setter code"
+        }
+      ]
+    }
+  },
+  "optional": {
+    "bag": {
+      "address": 147223908,
+      "size": 3072,
+      "status": "UNRESOLVED: empty candidate slots match visible empty Items/Medicine only"
+    },
+    "daycare": {
+      "egg_ready": 147325220,
+      "egg_seed": 147325228,
+      "parents": [
+        147324748,
+        147324988
+      ],
+      "occupied": [
+        147324740,
+        147324980
+      ],
+      "status": "UNRESOLVED: zero/unoccupied, no behavioral test"
+    },
+    "wild": {
+      "address": 136312644,
+      "stride": 484,
+      "status": "UNRESOLVED: no wild encounter tested"
+    },
+    "ui": {
+      "pss_menu": 1682368,
+      "save": 1682296,
+      "settings": 1682416,
+      "status": "UNRESOLVED context indicators; no readiness or safe-save claim"
+    }
+  },
+  "features": {
+    "live_rng": true,
+    "trainer_save": true,
+    "trainer_ram": true,
+    "party_research": true,
+    "automated_hunts": false,
+    "automatic_state_observer": false
+  },
+  "readiness": "INCOMPLETE full hunt: dialogue wait, starter selection and confirmation verified in scoped X 1.5 path; no complete bounded automatic attempt/controller tested",
+  "fingerprints": [
+    {
+      "address": 1048576,
+      "size": 256,
+      "sha256": "26f8b6ce9639c0154b6432b6992ba4ea3ee7061fcd735b0873dce6352e9c9ccf",
+      "purpose": "X 1.5 installed-code identity (no routine semantics inferred)"
+    },
+    {
+      "address": 1154124,
+      "size": 384,
+      "sha256": "e182bdfc42d2275f559284dbf5ead2163d74f8f622e84885624ead67e0a16a78",
+      "purpose": "X 1.5 installed-code identity (no routine semantics inferred)"
+    },
+    {
+      "address": 1201400,
+      "size": 384,
+      "sha256": "7b5d3ebd3505871d43cf051d9549f21b55a266c5d91d55719faf60fe6124e040",
+      "purpose": "X 1.5 installed-code identity (no routine semantics inferred)"
+    },
+    {
+      "address": 1457348,
+      "size": 384,
+      "sha256": "31c89ddd77ecb259fc5c7f6caaa5223012a143d50d8a126fb0161f74edfcc378",
+      "purpose": "X 1.5 installed-code identity (no routine semantics inferred)"
+    },
+    {
+      "address": 4194304,
+      "size": 256,
+      "sha256": "6c3b6cf715aef0791c095c100a80b4f4f63fb188e6015eac0841a876f568fde6",
+      "purpose": "X 1.5 installed-code identity (no routine semantics inferred)"
+    }
+  ],
+  "evidence": "captures/x15_20260921T164202Z; DEVELOPMENT_NOTES.md",
+  "public_hypotheses_source": "external research reference; not distributed",
+  "starter_field_model": {
+    "status": "STRONG CANDIDATE for X 1.5: one independently captured ordinary Froakie matches; X 1.0 evidence remains separately verified",
+    "rng_source": "main_mt19937",
+    "advance_unit": "one 32-bit main MT output",
+    "default_search_max_advance": 100000,
+        "calibration_status": "V2 SHARED-REFERENCE CALIBRATION VERIFIED; BEST-EFFORT LIVE TARGET EXECUTION ENABLED",
+    "calibration_speed_percent": 100,
+    "calibration_search_max_advance": 100000,
+    "calibration_encounter_type": "XY_STARTER",
+        "live_target_execution": true,
+    "species": 656,
+    "ec_relative_offset": 0,
+    "pid_relative_offset": 1,
+    "iv_relative_offsets": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "iv_order": [
+      "HP",
+      "Attack",
+      "Defense",
+      "SpAttack",
+      "SpDefense",
+      "Speed"
+    ],
+    "nature_relative_offset": 9,
+    "evidence": "captures/x15_20260921T164202Z/froakie_analysis.json"
+  },
+  "automatic_rng": {
+    "enabled": true,
+        "status": "BEST-EFFORT TARGETING ENABLED FROM TRUSTED V2 CALIBRATION; LIVE RNG HUNT TEST PENDING",
+        "scope": "Bounded automatic self-calibration and best-effort target attempts; generated PK6 remains authoritative",
+    "configured_speed": 100,
+    "requires_stable_runtime_calibration": true,
+        "trigger_reference_live_verified": true,
+        "trigger_reference_status": "V2 shared pre-keydown reference verified by five independent exact Froakie reconstructions",
+        "minimum_samples": 2,
+        "maximum_calibration_attempts": 2,
+        "maximum_reference_audit_attempts": 5,
+        "maximum_target_attempts": 10,
+    "maximum_intrinsic_spread": 0,
+        "maximum_model_relative_spread": 0.02,
+        "search_bound": 100000,
+        "minimum_trigger_lead": 64
+  },
+  "starter_selector": {
+    "status": "VERIFIED current X 1.5 Aquacorde starter selection, reversible cursor and Yes/No; full automatic attempt not tested",
+    "module_name": "DllPoke3Select",
+    "module_base": 6983680,
+    "module_size": 32768,
+    "module_sha256": "03ec227d256460f27dc1e7bd5752432c0a62774c8f3460cb2c6ed3508bde55c7",
+    "process_type": "N3app11poke3select4ProcE",
+    "process_vtable": 7010500,
+    "view_vtable": 7010560,
+    "lower_vtable": 7010672,
+    "upper_vtable": 7010788,
+    "data_vtable": 7010484,
+    "model_vtable": 7010868,
+    "species": [
+      650,
+      653,
+      656
+    ],
+    "names": [
+      "CHESPIN",
+      "FENNEKIN",
+      "FROAKIE"
+    ],
+    "index_offset": 180,
+    "phase_offset": 188,
+    "input_enabled_offset": 45,
+    "confirmation_types": [
+      5875648,
+      5875976,
+      5875048
+    ],
+    "evidence": "captures/poke3_20260922",
+    "scope": "Tested module load base and code only; heap pointers resolved dynamically, unknown revision/relocation fails closed"
+  }
+}
